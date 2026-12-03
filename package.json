@@ -1,0 +1,13 @@
+{
+  "name": "simple-express-ci-cd",
+  "version": "1.0.0",
+  "description": "A simple Express app with GitHub Actions CI",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
